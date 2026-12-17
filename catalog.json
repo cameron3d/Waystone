@@ -1,0 +1,44 @@
+{
+  "name": "Waystone",
+  "addons": [
+    {
+      "id": "ForeverGuildWishlist",
+      "title": "BiS Buddies",
+      "version": "1.4.2",
+      "author": "Syykes",
+      "description": "Plan upgrades, share wishlists and find bosses your guild needs.",
+      "category": "Gear \u0026 raids",
+      "interface": "16001",
+      "file": "packages/ForeverGuildWishlist-1.4.2-6f1cdf972033a5389c1e2ea88886e08bd6befa68b4fb5807be886cacff1d506e.zip",
+      "sha256": "6f1cdf972033a5389c1e2ea88886e08bd6befa68b4fb5807be886cacff1d506e",
+      "size": 2474767,
+      "notes": "Open your wishlist with /bb, browse pre-raid gear with /bb bis or see raid sets with /bb raid. Use /bb track to follow a run."
+    },
+    {
+      "id": "Emberfall",
+      "title": "Emberfall",
+      "version": "1.1.0",
+      "author": "Syykes",
+      "description": "Clear falling runes solo, team up with friends or battle your party in the arena.",
+      "category": "Minigames",
+      "interface": "16001",
+      "file": "packages/Emberfall-1.1.0-785d3402562112ae389844a5ff7c9fa2bda285df08a16ab946dbf844913ec757.zip",
+      "sha256": "785d3402562112ae389844a5ff7c9fa2bda285df08a16ab946dbf844913ec757",
+      "size": 103988,
+      "notes": "Type /ember outside combat. Play solo or form a party of two to five. Everyone needs version 1.1.0 to use the same piece sequence and join the same lobby."
+    },
+    {
+      "id": "ForeverBagLocks",
+      "title": "Forever Bag Locks",
+      "version": "1.0.3",
+      "author": "Syykes",
+      "description": "Pin items in place and sort the rest of your bags around them.",
+      "category": "Inventory",
+      "interface": "16001",
+      "file": "packages/ForeverBagLocks-1.0.3-e903f746c5cbc4172f1dbd9e49dac183745adf33c36116de23da920abe322c4b.zip",
+      "sha256": "e903f746c5cbc4172f1dbd9e49dac183745adf33c36116de23da920abe322c4b",
+      "size": 9409,
+      "notes": "Right-click the Clean Up Bags broom to lock individual stacks. Left-click to sort from the top left. Works with combined and separate bags. Type /baglocks to toggle lock editing."
+    }
+  ]
+}
